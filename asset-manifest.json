@@ -1,0 +1,29 @@
+{
+  "files": {
+    "main.css": "/Final_moaz_sobhy/static/css/main.91af23fa.css",
+    "main.js": "/Final_moaz_sobhy/static/js/main.bc495503.js",
+    "static/js/453.561a5237.chunk.js": "/Final_moaz_sobhy/static/js/453.561a5237.chunk.js",
+    "static/media/photo4.jpeg": "/Final_moaz_sobhy/static/media/photo4.bec840f52f2b933a4fb3.jpeg",
+    "static/media/photo21.jpeg": "/Final_moaz_sobhy/static/media/photo21.f8b9044db7e8b29f3c3c.jpeg",
+    "static/media/photo5.jpeg": "/Final_moaz_sobhy/static/media/photo5.f8b9044db7e8b29f3c3c.jpeg",
+    "static/media/photo2.jpeg": "/Final_moaz_sobhy/static/media/photo2.f24ef09787d0ffeda244.jpeg",
+    "static/media/My_CV.pdf": "/Final_moaz_sobhy/static/media/My_CV.575848e9aeb2c8425e5c.pdf",
+    "static/media/photo3.jpeg": "/Final_moaz_sobhy/static/media/photo3.6a5a62344cb8511e6d84.jpeg",
+    "static/media/revicons.eot": "/Final_moaz_sobhy/static/media/revicons.a77de540a38981833f9e.eot",
+    "static/media/revicons.ttf": "/Final_moaz_sobhy/static/media/revicons.57fd05d4ae650374c8de.ttf",
+    "static/media/mycar.jpeg": "/Final_moaz_sobhy/static/media/mycar.c126efdfdbb80bf344d8.jpeg",
+    "static/media/revicons.woff": "/Final_moaz_sobhy/static/media/revicons.e8746a624ed098489406.woff",
+    "static/media/nav-icon3.svg": "/Final_moaz_sobhy/static/media/nav-icon3.72cef43bc93b04f52e29f022ef720f8b.svg",
+    "static/media/logo.svg": "/Final_moaz_sobhy/static/media/logo.3c6c479cfa1d154dbfccd4d5f91320f4.svg",
+    "index.html": "/Final_moaz_sobhy/index.html",
+    "static/media/nav-icon1.svg": "/Final_moaz_sobhy/static/media/nav-icon1.dff40ae802524d8fc0cbce3f312abe4f.svg",
+    "static/media/nav-icon2.svg": "/Final_moaz_sobhy/static/media/nav-icon2.a39f0e5e47e442dafcc5c9c320f19f6f.svg",
+    "main.91af23fa.css.map": "/Final_moaz_sobhy/static/css/main.91af23fa.css.map",
+    "main.bc495503.js.map": "/Final_moaz_sobhy/static/js/main.bc495503.js.map",
+    "453.561a5237.chunk.js.map": "/Final_moaz_sobhy/static/js/453.561a5237.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.91af23fa.css",
+    "static/js/main.bc495503.js"
+  ]
+}
